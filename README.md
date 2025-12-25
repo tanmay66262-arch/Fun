@@ -1,0 +1,2 @@
+# Fun
+Just a script
